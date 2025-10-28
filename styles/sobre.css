@@ -1,0 +1,180 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #525b64, #0088ff);
+  color: #fff;
+}
+
+.site-header {
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-flex {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.main-nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #0a2540;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.main-nav a:hover {
+  color: #007bff;
+}
+
+.sobre-container {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.intro h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.valores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.card {
+  background: #fff;
+  color: #333;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+.card h2 {
+  color: #007bff;
+  margin-bottom: 0.5rem;
+}
+
+.card ul {
+  padding-left: 1.2rem;
+}
+
+.historia {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.historia h2 {
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.site-footer {
+  background-color: #fff;
+  padding: 2rem;
+  margin-top: 4rem;
+  text-align: center;
+  color: #333;
+}
+
+.footer-nav {
+  margin: 1rem 0;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.footer-nav a {
+  text-decoration: none;
+  color: #0a2540;
+}
+
+.footer-nav a:hover {
+  color: #007bff;
+}
+
+.legal {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.valores-lista {
+  list-style: none; 
+  padding: 0;       
+  margin: 0;
+}
+
+.valores-lista li {
+  margin-bottom: 1px;
+  font-size: 1em;
+  color: #333;
+}
+
+.valores .card ul {
+  list-style: none;  
+  padding: 0;
+  margin: 0;
+  text-align: left; 
+
+  /* ====== FOOTER PADRÃO ====== */
+.site-footer {
+  background-color: #111;
+  color: #f2f2f2;
+  padding: 40px 20px;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.footer-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-brand .brand {
+  font-size: 1.6em;
+  font-weight: bold;
+  color: #00aaff;
+  text-decoration: none;
+}
+
+.footer-brand p {
+  margin-top: 8px;
+  font-size: 0.95em;
+  color: #ccc;
+}
+
+.footer-legal {
+  margin-top: 15px;
+  font-size: 0.85em;
+  color: #999;
+  border-top: 1px solid #333;
+  padding-top: 10px;
+}
